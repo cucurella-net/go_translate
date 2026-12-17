@@ -1,0 +1,72 @@
+
+Please select a font!
+Si et plau selecciona una font!
+
+Actual font
+Font actual
+
+Download and unzip fonts
+Descarrega i descomprimeix fonts
+
+Other actions with themes and fonts.
+Altres accions amb els temes i les fonts.
+
+Admin themes and fonts
+Admin temes i fonts
+
+upload theme file
+upload arxiu de tema
+
+Compress and download
+Comprimir i descarregar
+
+actual theme
+tema actual
+
++ INFO themes and fonts
++ INFO temes i fonts
+
+Visibility borders divs.
+Visibilitat dels bordes dels divs.
+
+Pending finish upgrades.
+Actualitzacions pendents de finalitzar.
+
+clic here
+clic aqui
+
+for finish upgrade
+per finalitzar l'actualització
+
+Found upgrade !
+S'ha trobat una actualització !
+
+Downloading
+Descarregant
+
+Apply upgrade now
+Aplicar actualització ara
+
+size is 0
+el tamany és 0
+
+No upgrades.
+No hi han actualitzacions.
+
+check now
+buscar ara
+
+It has been successfully updated!
+S'ha actualitzat correctament!
+
+updating: unzip error.
+actualitzant: unzip error.
+
+File  not found.
+Arxiu no trobat.
+
+Very large files !
+Arxius massa grossos !
+
+selected files!
+arxius seleccionats!

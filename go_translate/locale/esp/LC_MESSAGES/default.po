@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: español\n"
+"POT-Creation-Date: 2026-07-16 09:46+0200\n"
+"PO-Revision-Date: 2026-07-16 09:49+0200\n"
+"Last-Translator: Carles Bataller <cucurella@gmail.com>\n"
+"Language-Team: \n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.4.2\n"
+"X-Poedit-Basepath: ../../..\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: T_\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: themes.php:594
+msgid "Please select a font!"
+msgstr "Por favor selecciona una fuente!"
+
+#: themes.php:598
+msgid "Actual font"
+msgstr "Fuente actual"
+
+#: themes.php:665
+msgid "Download and unzip fonts"
+msgstr "Descargar y descomprimir fuentes"
+
+#: themes.php:680
+msgid "Other actions with themes and fonts."
+msgstr "Otras acciones con los temas y las fuentes."
+
+#: themes.php:684
+msgid "Admin themes and fonts"
+msgstr "Admin temas y fuentes"
+
+#: themes.php:686
+msgid "upload theme file"
+msgstr "upload archivo de tema"
+
+#: themes.php:688
+msgid "Compress and download"
+msgstr "Comprimir y descargar"
+
+#: themes.php:688
+msgid "actual theme"
+msgstr "tema actual"
+
+#: themes.php:690
+msgid "+ INFO themes and fonts"
+msgstr "+ INFO temas y fuentes"
+
+#: themes.php:703
+msgid "Visibility borders divs."
+msgstr "Visibilidad de los bordes de los divs."
+
+#: upgrade.php:44
+msgid "Pending finish upgrades."
+msgstr "Actualizaciones pendientes de finalizar."
+
+#: upgrade.php:52 upgrade2.php:80
+msgid "clic here"
+msgstr "clic aqui"
+
+#: upgrade.php:52 upgrade2.php:80
+msgid "for finish upgrade"
+msgstr "para finalizar la actualización"
+
+#: upgrade.php:116
+msgid "Found upgrade !"
+msgstr "Se ha encontrado una actualización !"
+
+#: upgrade.php:120
+msgid "Downloading"
+msgstr "Descargando"
+
+#: upgrade.php:151
+msgid "Apply upgrade now"
+msgstr "Aplicar actualización ahora"
+
+#: upgrade.php:167
+msgid "size is 0"
+msgstr "el tamaño es 0"
+
+#: upgrade.php:173
+msgid "No upgrades."
+msgstr "No hay actualizaciones."
+
+#: upgrade.php:188
+msgid "check now"
+msgstr "comprobar ahora"
+
+#: upgrade2.php:51
+msgid "It has been successfully updated!"
+msgstr "Se ha actualizado correctamente !"
+
+#: upgrade2.php:54
+msgid "updating: unzip error."
+msgstr "actualizando: unzip error."
+
+#: upgrade2.php:85
+msgid "File  not found."
+msgstr "Archivo no encontrado."
+
+#: upload_js.inc.php:121 upload_js_drag_drop.inc.php:76
+msgid "Very large files !"
+msgstr "Archivos demasiado grandes !"
+
+#: upload_js.inc.php:128 upload_js_drag_drop.inc.php:83
+msgid "selected files!"
+msgstr "archivos seleccionados !"
+

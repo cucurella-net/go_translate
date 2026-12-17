@@ -1,0 +1,71 @@
+Please select a font!
+Por favor selecciona una fuente!
+
+Actual font
+Fuente actual
+
+Download and unzip fonts
+Descargar y descomprimir fuentes
+
+Other actions with themes and fonts.
+Otras acciones con los temas y las fuentes.
+
+Admin themes and fonts
+Admin temas y fuentes
+
+upload theme file
+upload archivo de tema
+
+Compress and download
+Comprimir y descargar
+
+actual theme
+tema actual
+
++ INFO themes and fonts
++ INFO temas y fuentes
+
+Visibility borders divs.
+Visibilidad de los bordes de los divs.
+
+Pending finish upgrades.
+Actualizaciones pendientes de finalizar.
+
+clic here
+clic aqui
+
+for finish upgrade
+para finalizar la actualización
+
+Found upgrade !
+Se ha encontrado una actualización !
+
+Downloading
+Descargando
+
+Apply upgrade now
+Aplicar actualización ahora
+
+size is 0
+el tamaño es 0
+
+No upgrades.
+No hay actualizaciones.
+
+check now
+comprobar ahora
+
+It has been successfully updated!
+Se ha actualizado correctamente !
+
+updating: unzip error.
+actualizando: unzip error.
+
+File  not found.
+Archivo no encontrado.
+
+Very large files !
+Archivos demasiado grandes !
+
+selected files!
+archivos seleccionados !
